@@ -1,9 +1,11 @@
 # Hi, I'm Akshita Kulkarni 👋
 
 **Software Engineer | React · JavaScript · TypeScript · SQL · C++**
-2+ years building production web applications for healthcare and social-impact platforms. Strong on the frontend, and growing into full-stack and backend engineering. Based in Pune, India.
+2+ years building and shipping production web applications for real clients and users. Strong on the frontend, and growing into full-stack and backend engineering. Based in Pune, India.
 
-🟢 **Open to Software Engineer, Full-Stack, and Frontend roles** (Pune, remote, or relocation)
+🟢 **Open to work:** Software Engineer · Associate Software Engineer · Software Developer · Frontend / React Developer · UI Developer · Full-Stack Developer (junior)
+
+📍 Based in Pune. **Open to relocation(Mumbai, Bengaluru, Hyderabad) and remote.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshita-kulkarni-835ab724a) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@akshitask153) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshita.ssk15@gmail.com)
 
